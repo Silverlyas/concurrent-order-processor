@@ -1,0 +1,32 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (installed packages)
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE specific files (VS Code, JetBrains)
+.idea/
+.vscode/
+*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# My binary output (из нашего Dockerfile/Makefile)
+/bin/
+server
+order-processor
